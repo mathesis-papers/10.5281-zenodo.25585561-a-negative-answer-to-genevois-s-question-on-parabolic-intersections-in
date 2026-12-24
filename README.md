@@ -5,13 +5,15 @@
 We answer Genevois's Question 9.4 (§9, p. 47, arXiv:2505.09194v1) negatively by exhibiting two parabolic subgroups of a quandle product of order 16 whose intersection is nonparabolic. The example has trivial holonomy. For abelian groups permuting commuting lamps of order two, we show that closure under binary intersections implies closure under arbitrary intersections. Both are equivalent to every finite set of lamp positions having trivial or full setwise stabilizer.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25585562](https://doi.org/10.5281/zenodo.25585562)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25585561](https://doi.org/10.5281/zenodo.25585561)
 - License: CC-BY-4.0
 - Version: 3
 - Mathesis record: [genevois2505q94](https://mathesis-omega-research.apps.chrono-ai.fun/papers/genevois2505q94?version=3)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). A negative answer to Genevois's question on parabolic intersections in quandle products. Mathesis, version 3. https://mathesis-omega-research.apps.chrono-ai.fun/papers/genevois2505q94?version=3
+Haobo Ma, Wenlin Zhang (2026). A negative answer to Genevois's question on parabolic intersections in quandle products. Mathesis, version 3. https://doi.org/10.5281/zenodo.25585562
 
 ## Statement progress
 
