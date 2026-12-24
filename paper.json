@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 70363,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "6ef554744cc4f3b9fcf39c1a186fb3f82e3db28e061ca6417bb75941990e778e",
+      "sha256": "6ef554744cc4f3b9fcf39c1a186fb3f82e3db28e061ca6417bb75941990e778e"
+    },
+    "source": {
+      "bytes": 9263,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "853fa1a7812471e9b13c3f86822bba215f74941f50e1bbff9dede8d44e0a2705",
+      "sha256": "853fa1a7812471e9b13c3f86822bba215f74941f50e1bbff9dede8d44e0a2705"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer Genevois's Question 9.4 (§9, p. 47, arXiv:2505.09194v1) negatively by exhibiting two parabolic subgroups of a quandle product of order 16 whose intersection is nonparabolic. The example has trivial holonomy. For abelian groups permuting commuting lamps of order two, we show that closure under binary intersections implies closure under arbitrary intersections. Both are equivalent to every finite set of lamp positions having trivial or full setwise stabilizer.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 3,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "06e47edea5ac4ee0f92ef7919243e54bc651a5d7",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/06e47edea5ac4ee0f92ef7919243e54bc651a5d7/D5/S3/FiniteGroups/Quandles/GenevoisQ94Settlement.lean#L361"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 70363,
+      "sha256": "6ef554744cc4f3b9fcf39c1a186fb3f82e3db28e061ca6417bb75941990e778e",
+      "url": "/api/v1/collected-papers/genevois2505q94/files/pdf?version=3"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-24T01:56:01.777394141Z",
+    "record": "genevois2505q94",
+    "repository_name": "10.5281-zenodo.25585561-a-negative-answer-to-genevois-s-question-on-parabolic-intersections-in",
+    "source": {
+      "bytes": 9263,
+      "sha256": "853fa1a7812471e9b13c3f86822bba215f74941f50e1bbff9dede8d44e0a2705",
+      "url": "/api/v1/collected-papers/genevois2505q94/files/source?version=3"
+    },
+    "title": "A negative answer to Genevois's question on parabolic intersections in quandle products",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-24T01:56:01.777394141Z",
+        "revision": "3",
+        "version": 3,
+        "version_label": null
+      }
+    ],
+    "work": "genevois2505q94"
+  }
+}

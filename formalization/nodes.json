@@ -1,0 +1,189 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:genevois2505q94:3:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "06e47edea5ac4ee0f92ef7919243e54bc651a5d7",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/06e47edea5ac4ee0f92ef7919243e54bc651a5d7/D5/S3/FiniteGroups/Quandles/GenevoisQ94Settlement.lean#L361"
+      },
+      "lineage": "collected:genevois2505q94:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "genevois2505q94",
+      "scope": "in_scope",
+      "statement": "Let a nontrivial abelian group $B$ act on a set $X$. In the semidirect product $C_2^{(X)}\\rtimes B$ of finitely supported binary lamps by $B$, take the factors to be the individual lamps and $B$. The following are equivalent.\n\\begin{enumerate}\n\\item Every finite subset of $X$ has setwise stabilizer $\\{1\\}$ or $B$.\n\\item Every intersection of two parabolic subgroups is parabolic.\n\\item Every intersection of a family of parabolic subgroups is parabolic.\n\\end{enumerate}",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A negative answer to Genevois's question on parabolic intersections in quandle products",
+      "toolchain": null,
+      "version": 3,
+      "work": "genevois2505q94"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:genevois2505q94:3:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "06e47edea5ac4ee0f92ef7919243e54bc651a5d7",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/06e47edea5ac4ee0f92ef7919243e54bc651a5d7/D5/S3/FiniteGroups/Quandles/GenevoisQ94Settlement.lean#L361"
+      },
+      "lineage": "collected:genevois2505q94:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "genevois2505q94",
+      "scope": "in_scope",
+      "statement": "Let a nontrivial abelian group $B$ act on a set $X$ by permutations. In the restricted wreath product $C_2^{(X)}\\rtimes B$ with factors $B$ and the individual lamps, parabolics are closed under arbitrary intersections exactly when the action is trivial, $B$ has prime order, or $B$ is torsion-free and acts freely on each nonsingleton orbit.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A negative answer to Genevois's question on parabolic intersections in quandle products",
+      "toolchain": null,
+      "version": 3,
+      "work": "genevois2505q94"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:genevois2505q94:3:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "06e47edea5ac4ee0f92ef7919243e54bc651a5d7",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/06e47edea5ac4ee0f92ef7919243e54bc651a5d7/D5/S3/FiniteGroups/Quandles/GenevoisQ94Settlement.lean#L361"
+      },
+      "lineage": "collected:genevois2505q94:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "genevois2505q94",
+      "scope": "in_scope",
+      "statement": "For each nontrivial abelian group $B$ there is a $B$-set $X$ such that in $C_2^{(X)}\\rtimes B$ every subgroup $H\\le B$ equals $B\\cap xBx^{-1}$ for some single lamp $x$ of order two. The product can be taken finite if $B$ is finite.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A negative answer to Genevois's question on parabolic intersections in quandle products",
+      "toolchain": null,
+      "version": 3,
+      "work": "genevois2505q94"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:genevois2505q94:3:s4",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "06e47edea5ac4ee0f92ef7919243e54bc651a5d7",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/06e47edea5ac4ee0f92ef7919243e54bc651a5d7/D5/S3/FiniteGroups/Quandles/GenevoisQ94Settlement.lean#L361"
+      },
+      "lineage": "collected:genevois2505q94:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "genevois2505q94",
+      "scope": "in_scope",
+      "statement": "Let $A,B$ be nontrivial groups and $\\beta\\colon B\\to\\operatorname{Aut}(A)$ a homomorphism with abelian image. In $Q=A\\rtimes_\\beta B$ with factors $A,B$, for every $x\\in A$,\n\\[\n B\\cap xBx^{-1}=\\{b\\in B:\\beta(b)(x)=x\\}.\n\\]\nAll binary intersections of parabolic subgroups of $Q$ are parabolic if and only if, for every $x\\in A$, its stabilizer on the right is either $\\{1\\}$ or $B$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A negative answer to Genevois's question on parabolic intersections in quandle products",
+      "toolchain": null,
+      "version": 3,
+      "work": "genevois2505q94"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:genevois2505q94:3:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "06e47edea5ac4ee0f92ef7919243e54bc651a5d7",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/06e47edea5ac4ee0f92ef7919243e54bc651a5d7/D5/S3/FiniteGroups/Quandles/GenevoisQ94Settlement.lean#L361"
+      },
+      "lineage": "collected:genevois2505q94:s5",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "genevois2505q94",
+      "scope": "in_scope",
+      "statement": "In the quandle product of the cyclic factors $\\langle a\\rangle$ of order $16$ and $\\langle t\\rangle$ of order $4$ on a chain with $t*a=a^{13}$, the group has order $64$ and\n\\[\n \\langle t\\rangle\\cap a^2\\langle t\\rangle a^{-2}=\\langle t^2\\rangle,\n\\]\nand the intersection is not parabolic.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A negative answer to Genevois's question on parabolic intersections in quandle products",
+      "toolchain": null,
+      "version": 3,
+      "work": "genevois2505q94"
+    }
+  ]
+}

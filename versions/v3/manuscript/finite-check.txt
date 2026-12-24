@@ -1,0 +1,6 @@
+Group order: 64; associativity checked on 262144 triples.
+Intersection in (lower, upper) coordinates: [(0, 0), (0, 2)].
+Distinct parabolic subgroups: 7; none equals the intersection.
+The gated projection of the translated upper coset is the entire upper coset.
+Two lamps: order 16, 7 parabolics, one distinct nonparabolic intersection [(0, 0), (0, 2)].
+Each translated upper vertex has its unique upper neighbor at the same exponent.

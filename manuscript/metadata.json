@@ -1,0 +1,23 @@
+{
+  "id": "genevois2505q94",
+  "revision": 3,
+  "problem_ids": [
+    "genevois2505q94"
+  ],
+  "topic": "Intersection of parabolic subgroups of quandle products",
+  "title": "A negative answer to Genevois's question on parabolic intersections in quandle products",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We answer Genevois's Question 9.4 (§9, p. 47, arXiv:2505.09194v1) negatively by exhibiting two parabolic subgroups of a quandle product of order 16 whose intersection is nonparabolic. The example has trivial holonomy. For abelian groups permuting commuting lamps of order two, we show that closure under binary intersections implies closure under arbitrary intersections. Both are equivalent to every finite set of lamp positions having trivial or full setwise stabilizer.",
+  "summary": "An order-16 quandle product with trivial holonomy answers Genevois’s question negatively. Written proofs classify closure under arbitrary parabolic intersections for abelian groups permuting commuting lamps of order two, realize every subgroup of the acting group in one product and give a two-factor criterion. GenevoisQ94Settlement.result negates the universal claim using the order-64 example. Finite checks cover both examples.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/06e47edea5ac4ee0f92ef7919243e54bc651a5d7/D5/S3/FiniteGroups/Quandles/GenevoisQ94Settlement.lean#L361"
+}
